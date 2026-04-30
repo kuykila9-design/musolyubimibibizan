@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#05050a" />
+  <meta name="description" content="WANDRLY · Иллюминати-круг из девяти посвящённых. Каждый — отдельная вселенная." />
+
+  <!-- OpenGraph / share -->
+  <meta property="og:title" content="WANDRLY · Illuminati" />
+  <meta property="og:description" content="Девять посвящённых. Один круг. Один знак." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ru_RU" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <title>WANDRLY · Illuminati</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+
+  <!-- Favicon (inline SVG triangle eye) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><polygon points='12,2 22,21 2,21' fill='none' stroke='%23d4af37' stroke-width='1.5'/><circle cx='12' cy='14' r='2' fill='%23d4af37'/></svg>" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="./assets/css/reset.css" />
+  <link rel="stylesheet" href="./assets/css/tokens.css" />
+  <link rel="stylesheet" href="./assets/css/animations.css" />
+  <link rel="stylesheet" href="./assets/css/main.css" />
+  <link rel="stylesheet" href="./assets/css/member.css" />
+</head>
+<body>
+
+  <!-- Loading splash (removed once first view paints) -->
+  <div id="loader" aria-hidden="true">
+    <div class="ring-load"></div>
+  </div>
+
+  <!-- Background particle field -->
+  <canvas class="bg-canvas" id="bg-canvas" aria-hidden="true"></canvas>
+
+  <!-- Cinematic transition curtain -->
+  <div class="curtain" id="curtain" aria-hidden="true"></div>
+
+  <!-- Top chrome (always visible) -->
+  <header class="top-bar">
+    <a class="brand" href="#/" aria-label="WANDRLY · home">
+      <span class="triangle" id="brand-triangle" aria-hidden="true"></span>
+      <span>WANDRLY · ORDO</span>
+    </a>
+    <button class="audio-toggle" id="audio-toggle" aria-pressed="false" type="button">
+      <span class="dot" aria-hidden="true"></span>
+      <span class="audio-label">audio · off</span>
+    </button>
+  </header>
+
+  <!-- Main app target — populated by JS router -->
+  <main id="app" role="main"></main>
+
+  <!-- Modules -->
+  <script type="module" src="./assets/js/app.js"></script>
+
+  <!-- No-JS fallback -->
+  <noscript>
+    <div style="position:fixed;inset:0;background:#05050a;color:#f4eddc;display:grid;place-items:center;text-align:center;padding:24px;font-family:serif;z-index:1000">
+      Этот сайт оживает только с включённым JavaScript. Включи и возвращайся — тебя ждёт круг.
+    </div>
+  </noscript>
+</body>
+</html>

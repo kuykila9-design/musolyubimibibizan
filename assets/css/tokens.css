@@ -1,0 +1,82 @@
+:root {
+  /* — palette — */
+  --bg-0: #05050a;
+  --bg-1: #0a0a14;
+  --bg-2: #11111d;
+  --bg-3: #181828;
+  --ink-0: #f4eddc;
+  --ink-1: #c8bfa8;
+  --ink-2: #807a6a;
+  --ink-3: #4a4538;
+  --gold: #d4af37;
+  --gold-soft: rgba(212, 175, 55, 0.18);
+  --gold-glow: rgba(212, 175, 55, 0.55);
+  --danger: #ff5a5f;
+  --line: rgba(212, 175, 55, 0.22);
+
+  /* default accent (overridden per-member) */
+  --accent: #d4af37;
+  --accent-soft: rgba(212, 175, 55, 0.22);
+  --accent-glow: rgba(212, 175, 55, 0.55);
+
+  /* — type — */
+  --font-display: 'Cinzel', 'Trajan Pro', 'Times New Roman', serif;
+  --font-body: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Menlo', monospace;
+
+  --t-xxl: clamp(2.8rem, 7vw, 5.4rem);
+  --t-xl:  clamp(2rem, 5vw, 3.4rem);
+  --t-lg:  clamp(1.4rem, 3.2vw, 2rem);
+  --t-md:  1.05rem;
+  --t-sm:  0.875rem;
+  --t-xs:  0.75rem;
+
+  /* — spacing (8px grid) — */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 64px;
+  --s-9: 96px;
+
+  /* — radii — */
+  --r-1: 4px;
+  --r-2: 8px;
+  --r-3: 14px;
+  --r-4: 22px;
+  --r-pill: 999px;
+
+  /* — motion — */
+  --ease-swift: cubic-bezier(.22, 1, .36, 1);
+  --ease-glide: cubic-bezier(.65, 0, .35, 1);
+  --ease-cinema: cubic-bezier(.86, 0, .07, 1);
+  --ease-breath: cubic-bezier(.45, .05, .55, .95);
+
+  --d-fast: 220ms;
+  --d-base: 420ms;
+  --d-slow: 720ms;
+  --d-cinema: 1200ms;
+
+  /* — depth — */
+  --shadow-1: 0 2px 8px rgba(0,0,0,.5);
+  --shadow-2: 0 8px 30px rgba(0,0,0,.55);
+  --shadow-3: 0 24px 80px rgba(0,0,0,.7);
+  --shadow-glow: 0 0 0 1px var(--accent-soft), 0 12px 40px var(--accent-glow);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --d-fast: 1ms;
+    --d-base: 1ms;
+    --d-slow: 1ms;
+    --d-cinema: 1ms;
+  }
+  * {
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
+  }
+}
